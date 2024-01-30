@@ -14,3 +14,51 @@ This project was created as part of the Back End boot camp at Promineo Tech. The
   - At least one entity must have all four.
 - Contains at least one one-to-many relationship.
 - Contains at least one many-to-many relationship.
+
+***
+
+Below is the Entity Relationship Diagram for this project. However, in short, this project utilizes the following tables:
+- `bookstore`
+- `employee`
+- `customer`
+- `orderb`
+- `book`
+- `bookstore_customer`
+- `bookstore_book`
+
+This project has the following entities:
+- `Bookstore`
+- `Book`
+- `Employee`
+- `Customer`
+- `Order`
+
+There is a one-to-many relationship between `Order` and `Book`, and `Employee` and `Bookstore`.
+
+There is a many-to-many relationship between `Book` and `Bookstore`, and `Customer` and `Bookstore`.
+
+***
+
+The following CRUD operations are possible in this project:
+- CREATE
+  - Bookstore
+  - Book
+  - Employee
+  - Customer
+  - Order
+- READ
+  - Bookstore
+  - Book
+  - Employee
+  - Customer
+  - Order
+- UPDATE
+  - Bookstore
+  - Book
+  - Employee
+  - Customer
+  - Order
+- DELETE
+  - Bookstore
+  - Book
+  - Employee
