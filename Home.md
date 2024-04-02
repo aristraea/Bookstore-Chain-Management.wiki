@@ -39,26 +39,51 @@ There is a many-to-many relationship between `Book` and `Bookstore`, and `Custom
 
 ***
 
-The following CRUD operations are possible in this project:
-- CREATE
-  - Bookstore
-  - Book
-  - Employee
-  - Customer
-  - Order
-- READ
-  - Bookstore
-  - Book
-  - Employee
-  - Customer
-  - Order
-- UPDATE
-  - Bookstore
-  - Book
-  - Employee
-  - Customer
-  - Order
-- DELETE
-  - Bookstore
-  - Book
-  - Employee
+The following CRUD operations are possible in this project.
+
+<table width="100%">
+  <thead align="center">
+    <tr border: none;>
+      <td></td>
+      <td><b>Bookstore</b></td>
+      <td><b>Employee</b></td>
+      <td><b>Book</b></td>
+      <td><b>Customer</b></td>
+      <td><b>Order</b></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>CREATE</strong></td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td><strong>READ</strong></td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td><strong>UPDATE</strong></td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+    </tr>
+    <tr>
+      <td><strong>DELETE</strong></td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>✅</td>
+      <td>❌</td>
+      <td>❌</td>
+    </tr>
+  </tbody>
+</table>
