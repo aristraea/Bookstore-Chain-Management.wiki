@@ -22,7 +22,7 @@ Upon successful deletion, the server will return a success message.
 Retrieve a book's information by creating a GET request to the `/{bookstoreId}/book/{bookId}` endpoint.
 
 Upon successful retrieval, the server will return the book's information.
-**
+***
 ### Retrieving all books by a genre
 Retrieve all books by genre in the database by creating a GET request to the /{bookstoreId}/book/genre/{genre} endpoint.
 
