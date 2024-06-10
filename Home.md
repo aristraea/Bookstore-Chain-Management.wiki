@@ -81,7 +81,7 @@ The following CRUD operations are possible in this project.
       <td><strong>DELETE</strong></td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
+      <td>❌</td>
       <td>❌</td>
       <td>❌</td>
     </tr>
