@@ -87,6 +87,7 @@ The following CRUD operations are possible in this project.
     </tr>
   </tbody>
 </table>
+
 ***
 
 ![Entity Relationship Diagram](https://github.com/aristraea/Bookstore-Chain-Management/blob/master/ERD.png)
