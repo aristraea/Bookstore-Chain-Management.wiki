@@ -47,13 +47,11 @@ The following CRUD operations are possible in this project.
       <td><b>Employee</b></td>
       <td><b>Book</b></td>
       <td><b>Customer</b></td>
-      <td><b>Order</b></td>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>CREATE</strong></td>
-      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
@@ -65,11 +63,9 @@ The following CRUD operations are possible in this project.
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
-      <td>✅</td>
     </tr>
     <tr>
       <td><strong>UPDATE</strong></td>
-      <td>✅</td>
       <td>✅</td>
       <td>✅</td>
       <td>✅</td>
@@ -79,7 +75,6 @@ The following CRUD operations are possible in this project.
       <td><strong>DELETE</strong></td>
       <td>✅</td>
       <td>✅</td>
-      <td>❌</td>
       <td>❌</td>
       <td>❌</td>
     </tr>
