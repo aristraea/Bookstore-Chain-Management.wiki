@@ -13,11 +13,6 @@ Update a book's information by creating a PUT request to the `/{bookstoreId}/boo
 
 Upon successful update, the server will return the book's ID and information.
 ***
-### Deleting a book
-Delete a book from the database by creating a DELETE request to the `/{bookstoreId}/book/{bookId}` endpoint.
-
-Upon successful deletion, the server will return a success message.
-***
 ### Retrieving a book by ID
 Retrieve a book's information by creating a GET request to the `/{bookstoreId}/book/{bookId}` endpoint.
 
