@@ -89,4 +89,4 @@ The following CRUD operations are possible in this project.
 </table>
 ***
 
-![](https://media.discordapp.net/attachments/1014598431815237714/1224790579456770102/image.png?ex=661ec61d&is=660c511d&hm=1ec556aadcaea633f9259bccaf958b0d0960dd80f7d168fecd8d044d58a5dfed&=&format=webp&quality=lossless&width=991&height=676)
+![Entity Relationship Diagram](https://github.com/aristraea/Bookstore-Chain-Management/blob/master/ERD.png)
