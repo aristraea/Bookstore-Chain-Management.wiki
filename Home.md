@@ -21,7 +21,6 @@ Below is the Entity Relationship Diagram for this project. However, in short, th
 - `bookstore`
 - `employee`
 - `customer`
-- `orderb`
 - `book`
 - `bookstore_customer`
 - `bookstore_book`
@@ -31,7 +30,6 @@ This project has the following entities:
 - `Book`
 - `Employee`
 - `Customer`
-- `Order`
 
 There is a one-to-many relationship between `Employee` and `Bookstore`.
 
