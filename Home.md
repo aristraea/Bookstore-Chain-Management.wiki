@@ -33,7 +33,7 @@ This project has the following entities:
 - `Customer`
 - `Order`
 
-There is a one-to-many relationship between `Order` and `Book`, and `Employee` and `Bookstore`.
+There is a one-to-many relationship between `Employee` and `Bookstore`.
 
 There is a many-to-many relationship between `Book` and `Bookstore`, and `Customer` and `Bookstore`.
 
